@@ -1,6 +1,6 @@
 Catagory - Apple
 
-Project Template-You're the CEO
+Project Template-CSR report card
 Coorpate Social Responsibllities-A branching story where the reader makes the calls on a real CSR situation your company faced, and their choices lead to different endings.
 
 Research-
